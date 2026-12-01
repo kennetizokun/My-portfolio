@@ -1,11 +1,17 @@
-import Navbar from "./components/general/navbar/Navbar";
+import About from "./components/home/About";
+import HeroSection from "./components/home/hero/HeroSection";
+import ServiceSection from "./components/home/service/ServiceSection";
+import SkillSection from "./components/skills/SkillSection";
+
 
 
 export default function Home() {
   return (
-    <div className="mt-auto items-center">
-    <Navbar/>
-    <p className="mt-[12000]">hello</p>
-    </div>
+    <>
+    <HeroSection/>
+    <ServiceSection/>
+    <About/>
+    <SkillSection/>
+    </>
   );
 }
