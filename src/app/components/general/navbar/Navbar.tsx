@@ -7,7 +7,7 @@ import { useEffect, useState } from "react";
 export const navLinks = [
   { url: "#home", label: "Home" },
   { url: "#services", label: "Services" },
-  { url: "#resume", label: "Resume" },
+  { url: "#about", label: "About" },
   { url: "#projects", label: "Projects" },
   { url: "#skills", label: "Skills" },
   { url: "#contact", label: "Contact" },
@@ -19,7 +19,7 @@ export default function Navbar() {
   useEffect(() => {
     const handleNavBackground = () => {
       if (window.scrollY >= 90) setNavBackground(true);
-      if (window.scrollY <= 90) setNavBackground(false);
+      if (window.scrollY < 90) setNavBackground(false);
     };
     window.addEventListener("scroll", handleNavBackground);
 
@@ -30,8 +30,8 @@ export default function Navbar() {
 
   return (
     <nav
-      className={`h-16 z-50 w-full fixed ${
-        navBackground ? "bg-slate-900" : ""
+      className={`h-16 z-50 w-full transition-all fixed ${
+        navBackground ? "bg-slate-900 shadow-md" : ""
       }`}
     >
       <div className="flex items-center h-full justify-between mx-auto w-[90%]">

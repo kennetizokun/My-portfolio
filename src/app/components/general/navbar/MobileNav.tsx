@@ -12,12 +12,12 @@ export default function MobileNav({ navOpen }: MobileNavProps) {
     <>
       {/* insetbackground */}
       <div
-        className={`fixed inset-0 z-50 opacity-30 w-full transform right-0 bg-black h-screen transition-all duration-500 ${showMobileNav} `}
+        className={`fixed inset-0 z-50 opacity-30 w-full transform right-0 bg-black h-screen transition-all duration-500 ${showMobileNav} md:hidden`}
       ></div>
 
       {/* navlink */}
       <ul
-        className={` fixed flex items-center justify-center text-white flex-col h-full transform transition-all duration-500 delay-300 w-[80%] sm:w-[60%] bg-slate-800 space-y-1 z-80 right-0 top-0 ${showMobileNav}`}
+        className={` fixed flex items-center justify-center text-white flex-col h-full transform transition-all duration-500 delay-300 w-[80%] sm:w-[60%] bg-slate-800 space-y-1 z-80 right-0 top-0 ${showMobileNav} md:hidden`}
       >
         {navLinks.map((link) => {
           return (
