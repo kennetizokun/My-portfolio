@@ -10,9 +10,9 @@ export default function Logo() {
           alt="Kenneth Izokun picture"
           width={40}
           height={40}
-          className="h-10 w-10 rounded-full border border-white object-cover"
+          className="h-10 w-10 hidden lg:flex rounded-full border border-white object-cover"
         />
-        <p className="hidden md:hidden lg:flex text-sm sm:block text-gray-300 ">Izokun K.E</p>
+        <span className=" text-sm font-semibold tracking-tight sm:block text-gray-300 ">K.E. <span className="text-indigo-400">Izokun</span></span>
       </div>
     </Link>
   );
