@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import {  Poppins } from "next/font/google";
+import { Poppins } from "next/font/google";
 import "./globals.css";
 import Navbar from "./components/general/navbar/Navbar";
 import Footer from "./components/general/Footer";
@@ -7,27 +7,43 @@ import Footer from "./components/general/Footer";
 const poppins = Poppins({
   variable: "--font-poppins",
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"]
+  weight: ["300", "400", "500", "600", "700"],
 });
 
-
 export const metadata: Metadata = {
-  title: "Portfolio",
-  description: "Kenneth E. Izokun's portfolio",
+  metadataBase: new URL("https://kennethizokun.com"),
+
+  title: "Kenneth Izokun | Frontend Developer",
+
+  description:
+    "Passionate about building modern, responsive, and user-friendly web applications.",
+
+  openGraph: {
+    title: "Kenneth Izokun | Frontend Developer",
+    description:
+      "Explore my portfolio, projects, skills, and experience in frontend development.",
+    url: "https://kennethizokun.com",
+    siteName: "Kenneth Izokun",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Kenneth Izokun - Frontend Developer",
+      },
+    ],
+    type: "website",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html
-      lang="en"
-      className={`${poppins.className} antialiased bg-slate-950`}
-    >
-      
+    <html lang="en" className={`${poppins.className} antialiased bg-slate-950`}>
       <body className="min-h-full flex flex-col">
-        <Navbar/>
+        <Navbar />
         {children}
-        <Footer/>
-        </body>
+        <Footer />
+      </body>
     </html>
   );
 }
