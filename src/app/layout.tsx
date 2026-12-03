@@ -13,23 +13,23 @@ const poppins = Poppins({
 export const metadata: Metadata = {
   metadataBase: new URL("https://kennethizokun.com"),
 
-  title: "Kenneth Izokun | Frontend Developer",
+  title: "Kenneth E. Izokun | Frontend Developer",
 
   description:
     "Passionate about building modern, responsive, and user-friendly web applications.",
 
   openGraph: {
-    title: "Kenneth Izokun | Frontend Developer",
+    title: "Kenneth E. Izokun | Frontend Developer",
     description:
       "Explore my portfolio, projects, skills, and experience in frontend development.",
     url: "https://kennethizokun.com",
-    siteName: "Kenneth Izokun",
+    siteName: "Kenneth E. Izokun",
     images: [
       {
-        url: "/og-image.png",
+        url: "/og-image-v2.jpg",
         width: 1200,
         height: 630,
-        alt: "Kenneth Izokun - Frontend Developer",
+        alt: "Kenneth E. Izokun - Frontend Developer",
       },
     ],
     type: "website",
