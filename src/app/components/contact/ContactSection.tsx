@@ -90,7 +90,7 @@ export default function ContactSection() {
             Let&apos;s Work Together
           </h2>
 
-          <p className="leading-7 text-gray-400">
+          <p className="leading-7 text-gray-400 text-center">
             I&apos;m currently open to internship opportunities and junior
             frontend developer roles. Whether you&apos;re looking to
             collaborate on a project, have an opportunity to share, or
